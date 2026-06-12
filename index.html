@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshit Parpe · Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo" href="#hero">hprs<span class="dot">.</span></span>
+      <ul class="nav-links">
+        <!-- <li><a href="#about">About</a></li> -->
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <!-- <a href="#about">About</a> -->
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span class="terminal-prompt">~/harshit $</span> <span class="typewriter" id="typewriter"></span><span class="cursor">▋</span></p>
+        <h1 class="hero-name">Harshit<br><span class="name-accent">Parpe</span></h1>
+        <p class="hero-sub">B.Tech Information Technology @ DTU</p>
+        <p class="hero-desc">Building at the intersection of <em>cybersecurity</em>, <em>data engineering</em>, and <em>full-stack development</em>.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-val">7.72</span><span class="stat-label">CGPA</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-val">Top 15%</span><span class="stat-label">TryHackMe</span></div>
+          <!-- <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-val">Top 1%</span><span class="stat-label">C-DAC Program</span></div> -->
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <span class="t-dot red"></span>
+            <span class="t-dot yellow"></span>
+            <span class="t-dot green"></span>
+            <span class="t-title">harshit-parpe.py</span>
+          </div>
+          <div class="terminal-body">
+          <p><span class="tk-com"># harshit.dev</span></p>
+          <p><span class="tk-kw">class</span> <span class="tk-fn">Engineer</span>:</p>
+          <p>&nbsp;&nbsp;focus <span class="tk-op">=</span> [<span class="tk-str">"Cybersecurity"</span>, <span class="tk-str">"Software Engineering"</span>, <span class="tk-str">"Data"</span>]</p>
+          <p>&nbsp;&nbsp;location <span class="tk-op">=</span> <span class="tk-str">"Delhi Technological University"</span></p>
+          <p>&nbsp;&nbsp;status <span class="tk-op">=</span> <span class="tk-str">"Always Learning"</span></p>
+          <p>&nbsp;</p>
+          <p><span class="tk-com"># Current Objectives</span></p>
+          <p><span class="tk-str">→</span> Building scalable web applications</p>
+          <p><span class="tk-str">→</span> Analyzing cyber threats worldwide</p>
+          <p><span class="tk-str">→</span> Designing cloud-native data pipelines</p>
+          <p><span class="tk-str">→</span> Preparing for SWE internships '26</p>
+          <p>&nbsp;</p>
+          <p><span class="tk-com"># Build. Break. Learn. Repeat.</span></p>
+          <p class="blink-line"><span class="terminal-prompt">$</span> <span class="tk-str">shipping ideas into reality...</span> <span class="blink">█</span></p>
+        </div>
+        </div>
+        <div class="glow-orb"></div>
+      </div>
+    </div>
+    <!-- <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div> -->
+  </section>
+
+  <!-- ABOUT -->
+  <!-- <section id="about">
+    <div class="container">
+      <div class="section-label">// About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>DTU student who builds real systems,<br><span class="text-accent">not just toy projects.</span></h2>
+          <p>I'm an Information Technology student at DTU with a growing interest in software engineering, full-stack development, cybersecurity, and data-driven systems. I enjoy building projects that combine problem-solving with real-world impact, from analytics platforms and cloud-based data pipelines to security-focused web applications.</p>
+          <p>Beyond academics, I enjoy collaborating with teams, participating in hackathons, getting into CTFs and bug bounty challenges, and contributing to student communities. I’m always open to connecting with people in tech, learning from new experiences, and exploring opportunities in software engineering and cybersecurity.</p>
+          <div class="about-links">
+            <a href="mailto:hprs.harshit@gmail.com" class="link-chip">✉ hprs.harshit@gmail.com</a>
+            <a href="https://github.com/" target="_blank" class="link-chip">⌥ GitHub</a>
+            <a href="https://www.linkedin.com/in/harshitparpe/" target="_blank" class="link-chip">in LinkedIn</a>
+            <a href="tel:+919810159634" class="link-chip">✆ +91 9810159634</a>
+          </div>
+        </div>
+        <div class="edu-card-wrap">
+          <h3 class="edu-heading">Education</h3>
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div>
+              <p class="edu-title">B.Tech, Information Technology</p>
+              <p class="edu-place">Delhi Technological University, New Delhi</p>
+              <p class="edu-meta">2023 – 2027 · CGPA: 7.72</p>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">🏫</div>
+            <div>
+              <p class="edu-title">CBSE Class XII</p>
+              <p class="edu-place">Amity International School, Delhi</p>
+              <p class="edu-meta">2023 · 85.6%</p>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">🏫</div>
+            <div>
+              <p class="edu-title">CBSE Class X</p>
+              <p class="edu-place">Delhi Public School</p>
+              <p class="edu-meta">2021 · 94%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label">// Experience</div>
+      <h2 class="section-title">Internships</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Cyber-Security Intern</h3>
+                <p class="exp-company">Elevate Labs <span class="remote-badge">Remote</span></p>
+              </div>
+              <span class="exp-date">Jun - Jul 2025</span>
+            </div>
+            <div class="exp-tags">
+              <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">React.js</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Linux</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Engineered a full-stack Cyber Threat Intelligence platform monitoring <strong>500+ IOCs</strong> across <strong>50+ countries</strong>, cutting analyst triage time <strong>40%</strong> via real-time geo-heat maps and time-series dashboards built in React and Flask.</li>
+              <li>Integrated <strong>AbuseIPDB</strong> and <strong>VirusTotal</strong> REST APIs for automated IOC enrichment, eliminating manual lookups and accelerating threat response for 20+ daily analyst queries.</li>
+              <li>Hardened server infrastructure using <strong>Nmap, Nessus, and UFW</strong> across 4 test environments, applying OOP design principles to keep security logic modular and testable.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Cyber-Gyan Virtual Intern</h3>
+                <p class="exp-company">C-DAC Noida <span class="gov-badge">MeitY, Govt. of India</span></p>
+              </div>
+              <span class="exp-date">Jul - Aug 2025</span>
+            </div>
+            <div class="exp-tags">
+              <span class="tag">Python</span><span class="tag">Linux</span><span class="tag">Wireshark</span><span class="tag">Ethical Hacking</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Completed a 6-week government-certified ethical hacking program — executed <strong>21 modules and 3 advanced labs</strong>, finishing in the <strong>top 1%</strong> of participants.</li>
+              <li>Delivered a capstone project analysing phishing bypass techniques across 10+ phishing samples, producing a structured findings report demonstrating systematic debugging and written communication skills.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">// Projects</div>
+      <h2 class="section-title">Selected Work</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-top">
+            <div class="project-icon">⚽</div>
+            <div class="project-links">
+              <a href="https://github.com/harshitparpe/football-analytics" target="_blank" class="proj-link">GitHub↗</a>
+              <a href="https://football-analytics-s3kk.vercel.app" target="_blank" class="proj-link">Live Demo↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Football Analytics Platform</h3>
+          <p class="project-subtitle">Full-Stack · ML Predictions</p>
+          <p class="project-desc">Full-stack analytics platform in Flask and PostgreSQL ingesting match data for 36 teams. Implementing a scikit-learn ML pipeline to predict match outcomes with 61% accuracy on 2,500 historical fixtures.</p>
+          <div class="project-metrics">
+            <span class="metric"><span class="metric-val">61%</span> ML accuracy</span>
+            <span class="metric"><span class="metric-val">36</span> teams</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Flask</span><span class="tag">PostgreSQL</span><span class="tag">scikit-learn</span><span class="tag">React.js</span><span class="tag">Python</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">☁️</div>
+            <div class="project-links">
+              <a href="https://github.com/harshitparpe/Online-Learning-Analytics" target="_blank" class="proj-link">GitHub↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Azure End-to-End Data Pipeline</h3>
+          <p class="project-subtitle">Medallion Architecture · Cloud ETL</p>
+          <p class="project-desc">Architected a 5-stage cloud ETL pipeline on Azure processing 1,225 records of online learning data. Resolved 7 data quality issue types — including 219 nulls, 17 duplicates, ~290 inconsistent labels — achieving ~95% data quality improvement.</p>
+          <div class="project-metrics">
+            <span class="metric"><span class="metric-val">95%</span> data quality</span>
+            <span class="metric"><span class="metric-val">5</span> pipeline stages</span>
+            <span class="metric"><span class="metric-val">2</span> Power BI dashboards</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Azure Data Factory</span><span class="tag">Databricks</span><span class="tag">Synapse Analytics</span><span class="tag">Power BI</span><span class="tag">PySpark</span><span class="tag">SQL</span>
+          </div>
+        </div>        
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">🛡️</div>
+            <div class="project-links">
+              <a href="https://github.com/harshitparpe/Cyber-Threat-Intelligence-Dashboard" target="_blank" class="proj-link">GitHub↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Cyber Threat Intelligence Platform</h3>
+          <p class="project-subtitle">Security · Real-time Dashboards</p>
+          <p class="project-desc">Full-stack CTI platform with geo-heat maps and time-series dashboards monitoring live IOCs. Integrates AbuseIPDB and VirusTotal for automated enrichment, cutting analyst triage time by 40%.</p>
+          <div class="project-metrics">
+            <span class="metric"><span class="metric-val">500+</span> IOCs</span>
+            <span class="metric"><span class="metric-val">40%</span> faster triage</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Flask</span><span class="tag">React.js</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">🧊</div>
+            <div class="project-links">
+              <a href="https://github.com/harshitparpe/Perishable-Goods-Monitoring" target="_blank" class="proj-link">GitHub↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Perishable Goods Monitoring</h3>
+          <p class="project-subtitle">IoT · Supply Chain · Real-time Analytics</p>
+          <p class="project-desc">Smart monitoring solution that tracks environmental conditions for perishable inventory in real time. Combines sensor data, automated alerts, and dashboard analytics to help prevent spoilage and maintain product quality throughout storage and transit.</p>
+          <div class="project-metrics">
+            <span class="metric"><span class="metric-val">93%</span> accuracy</span>
+            <span class="metric"><span class="metric-val">60%</span> food wastage reduction</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Flask</span><span class="tag">React.js</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">🎮</div>
+            <div class="project-links">
+              <a href="https://github.com/harshitparpe/arcade" target="_blank" class="proj-link">GitHub↗</a>
+              <a href="https://harshitparpe.github.io/arcade/" target="_blank" class="proj-link">Live Demo↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Arcade</h3>
+          <p class="project-subtitle">Browser-based · Classic Games · Interactive Web Application</p>
+          <p class="project-desc">A browser-based arcade featuring multiple classic games built with HTML, CSS, and JavaScript. Designed with responsive UI, smooth animations, and modular game logic to deliver an engaging gaming experience across devices.</p>
+          <div class="project-metrics">
+            <span class="metric"><span class="metric-val">6</span> games</span>
+            <span class="metric"><span class="metric-val">100%</span> client Side</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React.js</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">// Skills</div>
+      <h2 class="section-title">Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4 class="skill-group-title">Languages</h4>
+          <div class="skill-pills">
+            <span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">C</span><span class="pill">C++</span><span class="pill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">Frameworks &amp; DBs</h4>
+          <div class="skill-pills">
+            <span class="pill">React.js</span><span class="pill">Flask</span><span class="pill">REST APIs</span><span class="pill">MongoDB</span><span class="pill">PostgreSQL</span><span class="pill">scikit-learn</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">Cloud &amp; Data</h4>
+          <div class="skill-pills">
+            <span class="pill">Azure (ADF, Databricks, Synapse, ADLS Gen2)</span><span class="pill">Power BI</span><span class="pill">Tableau</span><span class="pill">ETL</span><span class="pill">Pandas</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">Security Tools</h4>
+          <div class="skill-pills">
+            <span class="pill">Nmap</span><span class="pill">Nessus</span><span class="pill">Wireshark</span><span class="pill">UFW</span><span class="pill">Linux</span><span class="pill">Metasploit</span><span class="pill">Burp Suite</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title">Tools &amp; Concepts</h4>
+          <div class="skill-pills">
+            <span class="pill">DSA</span><span class="pill">OOP</span><span class="pill">Git</span><span class="pill">JWT</span><span class="pill">Computer Networks</span><span class="pill">CI/CD basics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-label">// Recognition</div>
+      <h2 class="section-title">Achievements &amp; Leadership</h2>
+      <div class="ach-grid">
+        <div class="ach-card">
+          <span class="ach-icon">♠</span>
+          <p class="ach-title">Co-founder, SPADES Club</p>
+          <p class="ach-sub">200+ members · ₹1.5L+ sponsorships</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-icon">🔐</span>
+          <p class="ach-title">TryHackMe - Top 15% Globally</p>
+          <p class="ach-sub">30+ modules · Jun 2026</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-icon">🎨</span>
+          <p class="ach-title">Design Head, Rotaract DTU</p>
+          <p class="ach-sub">Directed 10+ events · 50+ promotional designs</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-icon">💻</span>
+          <p class="ach-title">Co-head, SITE DTU</p>
+          <p class="ach-sub">Led 5+ coding events · 300+ participants</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-icon">🏆</span>
+          <p class="ach-title">1st Place - CodeScript x Bugathon</p>
+        </div>
+        <div class="ach-card">
+          <span class="ach-icon">🥉</span>
+          <p class="ach-title">3rd Place - Code or Die 3.0</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <!-- <div class="section-label">// Contact</div> -->
+        <h2 class="contact-title">Let's build something<br><span class="text-accent">worth breaking.</span></h2>
+        <p class="contact-sub">Open to internships, collaborations, or just a good conversation about systems and security.</p>
+        <div class="contact-links">
+          <a href="mailto:hprs.harshit@gmail.com" class="contact-card">
+            <span class="cc-icon">✉</span>
+            <span>hprs.harshit@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/harshitparpe/" target="_blank" class="contact-card">
+            <span class="cc-icon">in</span>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://leetcode.com/u/user9738cz/" target="_blank" class="contact-card">
+            <span class="cc-icon">lc</span>
+            <span>LeetCode</span>
+          </a>
+          <a href="https://github.com/harshitparpe" target="_blank" class="contact-card">
+            <span class="cc-icon">G</span>
+            <span>GitHub</span>
+          </a>
+          <a href="https://tryhackme.com/p/hprs.harshit" target="_blank" class="contact-card">
+            <span class="cc-icon">thm</span>
+            <span>TryHackMe</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>Harshit Parpe · 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    // Typewriter effect
+    const phrases = ["data engineer.", "full-stack developer.", "cybersecurity analyst.", "graphic designer.", "learner."];
+    let phraseIdx = 0, charIdx = 0, deleting = false;
+    const el = document.getElementById('typewriter');
+    function type() {
+      const current = phrases[phraseIdx];
+      if (!deleting) {
+        el.textContent = current.slice(0, charIdx + 1);
+        charIdx++;
+        if (charIdx === current.length) { deleting = true; setTimeout(type, 1600); return; }
+      } else {
+        el.textContent = current.slice(0, charIdx - 1);
+        charIdx--;
+        if (charIdx === 0) { deleting = false; phraseIdx = (phraseIdx + 1) % phrases.length; }
+      }
+      setTimeout(type, deleting ? 45 : 90);
+    }
+    type();
+
+    // Sticky nav
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open');
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+    }));
+
+    // Scroll-reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.timeline-item, .project-card, .ach-card, .edu-card, .skill-group').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
